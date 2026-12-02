@@ -18,7 +18,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	"pkg.terner.net/domaindb/normalize"
+	"pkg.termer.net/domaindb/normalize"
 )
 
 // DefaultMaxDatabaseSize is the default maximum size of a single database, in bytes.

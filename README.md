@@ -31,7 +31,7 @@ This library is useful if:
 Add to your project by running:
 
 ```bash
-go get pkg.terner.net/domaindb
+go get pkg.termer.net/domaindb
 ```
 
 ## Examples

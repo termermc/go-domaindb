@@ -1,7 +1,7 @@
 package domaindb
 
 import (
-	"pkg.terner.net/domaindb/normalize"
+	"pkg.termer.net/domaindb/normalize"
 )
 
 // NormalizeDomainName normalizes the provided domain name by making it lowercase and converting any non-ASCII characters to ASCII punycode.

@@ -1,4 +1,4 @@
-module pkg.terner.net/domaindb
+module pkg.termer.net/domaindb
 
 go 1.26.0
 

@@ -7,7 +7,7 @@ import (
 	"os"
 	"time"
 
-	"pkg.terner.net/domaindb"
+	"pkg.termer.net/domaindb"
 )
 
 // DbDisposable is the name of the domain database that stores disposable email domains.

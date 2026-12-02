@@ -13,7 +13,7 @@ import (
 	"testing"
 	"time"
 
-	"pkg.terner.net/domaindb/normalize"
+	"pkg.termer.net/domaindb/normalize"
 )
 
 var integrationListUrls = map[string]string{
