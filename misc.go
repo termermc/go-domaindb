@@ -1,7 +1,7 @@
 package domaindb
 
 import (
-	"github.com/termermc/go-domaindb/normalize"
+	"pkg.terner.net/domaindb/normalize"
 )
 
 // NormalizeDomainName normalizes the provided domain name by making it lowercase and converting any non-ASCII characters to ASCII punycode.

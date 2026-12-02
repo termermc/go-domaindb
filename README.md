@@ -1,8 +1,8 @@
-# go-domaindb
+# domaindb
 
 Self-contained domain database library for Go.
 
-**See also: [go-ipdb](https://github.com/termermc/go-ipdb)**
+**See also: [ipdb](https://pkg.termer.net/ipdb)**
 
 Automatically downloads and caches domain databases for local in-process querying without reaching out to external APIs.
 
@@ -31,7 +31,7 @@ This library is useful if:
 Add to your project by running:
 
 ```bash
-go get github.com/termermc/go-domaindb
+go get pkg.terner.net/domaindb
 ```
 
 ## Examples

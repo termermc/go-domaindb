@@ -13,7 +13,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/termermc/go-domaindb/normalize"
+	"pkg.terner.net/domaindb/normalize"
 )
 
 var integrationListUrls = map[string]string{

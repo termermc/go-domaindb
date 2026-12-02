@@ -7,7 +7,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/termermc/go-domaindb"
+	"pkg.terner.net/domaindb"
 )
 
 // DbDisposable is the name of the domain database that stores disposable email domains.

@@ -18,7 +18,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/termermc/go-domaindb/normalize"
+	"pkg.terner.net/domaindb/normalize"
 )
 
 // DefaultMaxDatabaseSize is the default maximum size of a single database, in bytes.
