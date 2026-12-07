@@ -705,7 +705,7 @@ func (s *DomainDb) fetchSource(db *database, srcUrl *url.URL, fetch func() error
 			s.logger.Warn("failed to download database source, retrying",
 				"service", "domaindb.DomainDb",
 				"database_name", db.name,
-				"source", source,
+				"data_source", source,
 				"attempt", attempt,
 				"retry_in", delay.String(),
 				"error", err,
@@ -717,7 +717,7 @@ func (s *DomainDb) fetchSource(db *database, srcUrl *url.URL, fetch func() error
 			s.logger.Error("failed to download database source, failing the database update",
 				"service", "domaindb.DomainDb",
 				"database_name", db.name,
-				"source", source,
+				"data_source", source,
 				"attempt", attempt,
 				"error", err,
 			)
@@ -726,7 +726,7 @@ func (s *DomainDb) fetchSource(db *database, srcUrl *url.URL, fetch func() error
 			s.logger.Error("failed to download database source, skipping it",
 				"service", "domaindb.DomainDb",
 				"database_name", db.name,
-				"source", source,
+				"data_source", source,
 				"attempt", attempt,
 				"error", err,
 			)
